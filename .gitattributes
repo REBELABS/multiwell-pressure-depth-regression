@@ -1,0 +1,2 @@
+# Exclude Maple files misidentified as JetBrains MPS
+*.mpl -linguist-detectable
