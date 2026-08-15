@@ -52,10 +52,10 @@ Depth is centred separately within each well:
 $$
 x_j = d_j - d_{\mathrm{ref}},
 \qquad
-d_{\mathrm{ref}} = \operatorname{mean}(d).
+d_{\mathrm{ref}} = \frac{1}{n}\sum_{j=1}^{n} d_j.
 $$
 
-Centering makes the intercept interpretable as the estimated pressure near the mean observed depth rather than at the physically irrelevant value of zero depth.
+Here, $n$ is the number of depth observations in the well. Centering makes the intercept interpretable as the estimated pressure near the mean observed depth rather than at the physically irrelevant value of zero depth.
 
 ## Per-well model
 
